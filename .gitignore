@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+
+# Tools
+.idea/
+.pytest_cache/
+.ruff_cache/
+.coverage
+graphify-out/
+
+# Secrets and local-only files
+.env
+certs/*
+!certs/.gitkeep
